@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "FocusWatch — Distracting Site Tracker",
+  "version": "0.1.0",
+  "description": "Track time on distracting sites, set limits and see daily reports (local-first).",
+  "permissions": [
+    "storage",
+    "tabs",
+    "alarms",
+    "notifications",
+    "idle"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "FocusWatch"
+  },
+  "options_page": "options.html"
+}
